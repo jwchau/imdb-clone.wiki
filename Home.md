@@ -5,7 +5,7 @@
 [IMDB Live]()
 
 * [MVP list]()
-* [Schema]()
+* [Schema](https://github.com/jwchau/fullstackproject/wiki/schema)
 * [Sample State]()
 * [Frontend routes and components]()
 * [Backend routes]()
