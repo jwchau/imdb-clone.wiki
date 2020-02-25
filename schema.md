@@ -71,3 +71,17 @@
 | mediable_id   | bigint   | not null              |
 | mediable_type | string   | not null              |
 * index on medias, [:mediable_id, :mediable_type]
+
+## details
+| column name | datatype | details                   |
+|-------------|----------|---------------------------|
+| id          | integer  | not null, primary key     |
+| movie_id    | integer  | not null, indexed, unique |
+| summary     | string   |                           |
+| storyline   | text     |                           |
+| synopsis    | text     |                           |
+| website     | string   |                           |
+| box_office  | bigint   |                           |
+| company     | string   |                           |
+| technical   | string   |                           |
+* index on movie_id
