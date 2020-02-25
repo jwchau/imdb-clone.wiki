@@ -27,7 +27,7 @@
 * index on title, unique: true
 * index on year, unique: true
 
-## Review
+## reviews
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
 | id          | integer  | not null, primary key          |
@@ -36,7 +36,7 @@
 | body        | text     | not null                       |
 * index on [:movie_id, :user_id], unique: true
 
-## Ratings
+## ratings
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
 | id          | integer  | not null, primary key          |
@@ -54,7 +54,7 @@
 | taggable_type | string   | not null                  |
 * index on [:taggable_id, :taggable_type]
 
-## cast&crew 
+## castcrew 
 | column name | datatype | details                   |
 |-------------|----------|---------------------------|
 | id          | integer  | not null, primary key     |
@@ -63,7 +63,7 @@
 | birthdate   | datetime | not null                  |
 * index on name, unique: true
 
-## media
+## medias
 | column name   | datatype | details               |
 |---------------|----------|-----------------------|
 | id            | integer  | not null, primary key |
