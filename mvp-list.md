@@ -10,8 +10,8 @@ Blank, an IMDB clone, is a social media application that allows users to researc
 
 **4. Ratings/Reviews**
 
-**5. User profile: favorites, reviews, ratings, articles, lists**
+**5. Search user, css, grids**
 
-**6. Search user, css, grids**
+**6. User profile: favorites, reviews, ratings, articles, lists**
 
 **7. production README**
