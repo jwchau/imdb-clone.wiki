@@ -15,5 +15,59 @@
 * index on session_token, unique: true
 
 ## movies
+| column name | datatype | details               |
+|-------------|----------|-----------------------|
+| id          | integer  | not null, primary key |
+| title       | string   | not null, indexed     |
+| year        | integer  | not null, indexed     |
+| runtime     | integer  | not null              |
+| score       | integer  | not null              |
+| created_at  | datetime | not null              |
+| updated_at  | datetime | not null              |
+* index on title, unique: true
+* index on year, unique: true
 
+## Review
+| column name | datatype | details                        |
+|-------------|----------|--------------------------------|
+| id          | integer  | not null, primary key          |
+| movie_id    | integer  | not null, indexed, foreign key |
+| user_id     | integer  | not null, indexed, foreign key |
+| body        | text     | not null                       |
+* index on [:movie_id, :user_id], unique: true
 
+## Ratings
+| column name | datatype | details                        |
+|-------------|----------|--------------------------------|
+| id          | integer  | not null, primary key          |
+| movie_id    | integer  | not null, indexed, foreign key |
+| user_id     | integer  | not null, indexed, foreign key |
+| score       | integer  | not null                       |
+* index on [:movie_id, :user_id], unique: true
+
+## tags
+| column name   | datatype | details                   |
+|---------------|----------|---------------------------|
+| id            | integer  | not null, primary key     |
+| name          | string   | not null, indexed, unique |
+| taggable_id   | bigint   | not null                  |
+| taggable_type | string   | not null                  |
+* index on [:taggable_id, :taggable_type]
+
+## cast&crew 
+| column name | datatype | details                   |
+|-------------|----------|---------------------------|
+| id          | integer  | not null, primary key     |
+| name        | string   | not null, indexed, unique |
+| role        | string   | not null, indexed         |
+| birthdate   | datetime | not null                  |
+* index on name, unique: true
+
+## media
+| column name   | datatype | details               |
+|---------------|----------|-----------------------|
+| id            | integer  | not null, primary key |
+| name          | string   | not null              |
+| mediable_id   | bigint   | not null              |
+| mediable_type | string   | not null              |
+* index on medias, [:mediable_id, :mediable_type]
