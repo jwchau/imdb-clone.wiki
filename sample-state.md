@@ -5,7 +5,12 @@
     movies: {},
     reviews: {},
     ratings: {},
-     
+    taggers: {},
+    tags: {},
+    people: {},
+    castcrew: {},
+    medias: {},
+    details: {}
   ui: {
     loading: true/false
   },
