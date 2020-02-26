@@ -3,7 +3,7 @@
 ## users
 | column name     | datatype | details                   |
 |-----------------|----------|---------------------------|
-| id              | integer  | not null, primary key     |
+| `id`              | integer  | not null, primary key     |
 | username        | string   | not null, indexed, unique |
 | email           | string   | not null, indexed, unique |
 | session_token   | string   | not null, indexed, unique |
