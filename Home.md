@@ -10,4 +10,4 @@
 * [Frontend routes and components]()
 * [Backend routes]()
 
-* [rakin's schema](https://github.com/rrakin/full_stack_project/wiki/schema)
+* [rakin's schema](https://github.com/rakinaa/full_stack_project/wiki/schema)
