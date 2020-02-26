@@ -6,6 +6,8 @@
 
 * [MVP list](https://github.com/jwchau/fullstackproject/wiki/mvp-list)
 * [Schema](https://github.com/jwchau/fullstackproject/wiki/schema)
-* [Sample State]()
+* [Sample State](https://github.com/jwchau/fullstackproject/wiki/sample-state)
 * [Frontend routes and components]()
 * [Backend routes]()
+
+* [rakin's schema] (https://github.com/rrakin/full_stack_project/wiki/schema)
