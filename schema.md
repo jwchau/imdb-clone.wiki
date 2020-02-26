@@ -1,6 +1,6 @@
 # Database Schema
 
-## users
+## **`users`**
 | column name       | datatype | details                   |
 |-------------------|----------|---------------------------|
 | `id`              | integer  | not null, primary key     |
@@ -14,7 +14,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## movies
+## **`movies`**
 | column name   | datatype | details               |
 |---------------|----------|-----------------------|
 | `id`          | integer  | not null, primary key |
@@ -24,73 +24,73 @@
 | `score`       | integer  | not null              |
 | `created_at`  | datetime | not null              |
 | `updated_at`  | datetime | not null              |
-* index on title, unique: true
-* index on year, unique: true
+* index on `title`, unique: true
+* index on `year`, unique: true
 
-## reviews
+## **`reviews`**
 | column name   | datatype | details                        |
 |---------------|----------|--------------------------------|
 | `id`          | integer  | not null, primary key          |
 | `movie_id`    | integer  | not null, indexed, foreign key |
 | `user_id`     | integer  | not null, indexed, foreign key |
 | `body`        | text     | not null                       |
-* index on [:movie_id, :user_id], unique: true
+* index on `[:movie_id, :user_id]`, unique: true
 
-## ratings
+## **`ratings`**
 | column name   | datatype | details                        |
 |---------------|----------|--------------------------------|
 | `id`          | integer  | not null, primary key          |
 | `movie_id`    | integer  | not null, indexed, foreign key |
 | `user_id`     | integer  | not null, indexed, foreign key |
 | `score`       | integer  | not null                       |
-* index on [:movie_id, :user_id], unique: true
+* index on `[:movie_id, :user_id]`, unique: true
 
-## taggers
+## **`taggers`**
 | column name       | datatype | details                   |
 |-------------------|----------|---------------------------|
 | `id`              | integer  | not null, primary key     |
 | `tag_id`          | integer  | not null, indexed, unique |
 | `taggerable_id`   | bigint   | not null                  |
 | `taggerable_type` | string   | not null                  |
-* index on [:tag_id, :taggerable_id, :taggerable_type]
-* tag_id is a foreign key to tags table
+* index on `[:tag_id, :taggerable_id, :taggerable_type]`
+* `tag_id` is a foreign key to tags table
 
-## tags
+## **`tags`**
 | column name   | data type | details                   |
 |---------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `name`        | string    | not null, indexed, unique |
-*index on name
+* index on `name`
 
-## people
+## **`people`**
 | column name   | datatype | details                   |
 |---------------|----------|---------------------------|
 | `id`          | integer  | not null, primary key     |
 | `name`        | string   | not null, indexed         |
 | `birthdate`   | datetime | not null                  |
-* index on name
+* index on `name`
 
-## castcrew
+## **`castcrew`**
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `movie_id`    | integer   | not null, indexed, foreign key |
 | `person_id`   | integer   | not null, indexed, foreign key |
 | `role`        | string    | not null, indexed              |
-* index on role
-* movie_id is a foreign key to movies table
-* person_id is a foreign key to people table
+* index on `role`
+* `movie_id` is a foreign key to movies table
+* `person_id` is a foreign key to people table
 
-## medias
+## **`medias`**
 | column name     | datatype | details               |
 |-----------------|----------|-----------------------|
 | `id`            | integer  | not null, primary key |
 | `link`          | string   | not null              |
 | `mediable_id`   | bigint   | not null              |
 | `mediable_type` | string   | not null              |
-* index on medias, [:mediable_id, :mediable_type]
+* index on `[:mediable_id, :mediable_type]`
 
-## details
+## **`details`**
 | column name   | datatype | details                   |
 |---------------|----------|---------------------------|
 | `id`          | integer  | not null, primary key     |
@@ -102,5 +102,5 @@
 | `box_office`  | bigint   |                           |
 | `company`     | string   |                           |
 | `technical`   | string   |                           |
-* index on movie_id
-* movie_id is a foreign key to movies table
+* index on `movie_id`
+* `movie_id` is a foreign key to movies table
