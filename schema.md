@@ -46,14 +46,15 @@
 * index on `[:movie_id, :user_id]`, unique: true
 
 ## **`taggers`**
-| column name       | datatype | details                   |
-|-------------------|----------|---------------------------|
-| `id`              | integer  | not null, primary key     |
-| `tag_id`          | integer  | not null, indexed, unique |
-| `taggerable_id`   | bigint   | not null                  |
-| `taggerable_type` | string   | not null                  |
+| column name       | datatype | details                                |
+|-------------------|----------|----------------------------------------|
+| `id`              | integer  | not null, primary key                  |
+| `tag_id`          | integer  | not null, indexed, foreign key, unique |
+| `taggerable_id`   | integer  | not null, foreign key                  |
+| `taggerable_type` | string   | not null, foreign key                  |
 * index on `[:tag_id, :taggerable_id, :taggerable_type]`
 * `tag_id` is a foreign key to tags table
+* `taggerable_id` and `taggerable_type` are foreign keys to people/movies table
 
 ## **`tags`**
 | column name   | data type | details                   |
@@ -86,7 +87,7 @@
 |-----------------|----------|-----------------------|
 | `id`            | integer  | not null, primary key |
 | `link`          | string   | not null              |
-| `mediable_id`   | bigint   | not null              |
+| `mediable_id`   | integer  | not null              |
 | `mediable_type` | string   | not null              |
 * index on `[:mediable_id, :mediable_type]`
 
