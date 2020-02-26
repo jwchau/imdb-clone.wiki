@@ -9,5 +9,3 @@
 * [Sample State](https://github.com/jwchau/fullstackproject/wiki/sample-state)
 * [Frontend routes and components]()
 * [Backend routes]()
-
-* [rakin's schema](https://github.com/rakinaa/full_stack_project/wiki/schema)
