@@ -6,7 +6,7 @@
          "id": 1,
          "username": "moviebuff",
          "email": "mooover@fake.com",
-         "session_token": "AKSDIOWN1N5N1MNA091381",
+         "sessionToken": "AKSDIOWN1N5N1MNA091381",
        }
     },
     movies: {
@@ -21,25 +21,25 @@
     reviews: {
       "12": {
          "id": 12,
-         "movie_id": 292,
-         "user_id": 10,
+         "movieId": 292,
+         "userId": 10,
          "body": "great"
       }
     },
     ratings: {
       "62": {
          "id": 62,
-         "movie_id": 292,
-         "user_id": 10,
+         "movieId": 292,
+         "userId": 10,
          "score": 8
       }
     },
     taggers: {
       "20": {
          "id": 20,
-         "tag_id": 6,
-         "taggerable_id": 54,
-         "taggerable_type": "movies"
+         "tagId": 6,
+         "taggerableId": 54,
+         "taggerableType": "movies"
       }
     },
     tags: {
@@ -62,8 +62,8 @@
     castcrew: {
       "4": {
          "id": 4,
-         "movie_id": 12,
-         "person_id": 66,
+         "movieId": 12,
+         "personId": 66,
          "role": "director"
       }
     },
@@ -71,8 +71,8 @@
       "101": {
          "id": 101,
          "link": [link],
-         "mediable_id": 66,
-         "mediable_type": "people"
+         "mediableId": 66,
+         "mediableType": "people"
       }
     },
     details: {
@@ -83,7 +83,7 @@
          "storyline": "storyline me",
          "synopsis": "synononono",
          "website": "https://fakewebsite.com",
-         "box_office": 3_198_263_876_854,
+         "boxOffice": 3_198_263_876_854,
          "company": "WB",
          "technical": "Dolby"
       }
