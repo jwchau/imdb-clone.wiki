@@ -35,7 +35,7 @@ The following routes will render between `NavBar` and `Footer` components.
     * `ratingItem`
 * `/people/:id`
   * `moviesIndex`
-    *`movieIndexItem`
+    * `movieIndexItem`
 * `/tag/:id`
   * `moviesIndex`
-    *`movieIndexItem`
+    * `movieIndexItem`
