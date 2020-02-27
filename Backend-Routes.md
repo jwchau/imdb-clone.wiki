@@ -19,6 +19,15 @@
 `GET /api/users` - returns the relevant `users` filtered by `data`/`params`
 `POST /api/users` - sign up / create a new user
 
+### **reviews**
+`POST /api/movies/:id/reviews` - create a review
+`DELETE /api/reviews/:id` - remove a review
+`PATCH /api/reviews/:id` - edit a review
+
+### **ratings**
+`POST /api/movies/:id/ratings` - create a rating
+`DELETE /api/ratings/:id` - remove a rating
+`PATCH /api/ratings/:id` - edit a rating
 
 
 
