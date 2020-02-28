@@ -35,6 +35,9 @@
 | `user_id`     | integer  | not null, indexed, foreign key |
 | `body`        | text     | not null                       |
 * index on `[:movie_id, :user_id]`, unique: true
+* `movie_id` is a foreign key to movies table
+* `person_id` is a foreign key to people table
+
 
 ## **`ratings`**
 | column name   | datatype | details                        |
@@ -45,6 +48,7 @@
 | `score`       | integer  | not null                       |
 * index on `[:movie_id, :user_id]`, unique: true
 
+
 ## **`taggers`**
 | column name       | datatype | details                                |
 |-------------------|----------|----------------------------------------|
@@ -52,9 +56,8 @@
 | `tag_id`          | integer  | not null, indexed, foreign key, unique |
 | `taggerable_id`   | integer  | not null, foreign key                  |
 | `taggerable_type` | string   | not null, foreign key                  |
-* index on `[:tag_id, :taggerable_id, :taggerable_type]`
+* index on `[:tag_id, :taggerable_id, :taggerable_type]` :polymorphic association 
 * `tag_id` is a foreign key to tags table
-* `taggerable_id` and `taggerable_type` are foreign keys to people/movies table
 
 ## **`tags`**
 | column name   | data type | details                   |
