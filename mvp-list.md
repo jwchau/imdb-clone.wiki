@@ -4,7 +4,8 @@ Blank, an IMDB clone, is a social media application that allows users to researc
 
 **1. Host on Heroku**
 
-**2. New account creation, login, and guest mode**
+**2. New account creation, login, and guest mode (1 day) **
+
 
 **3. Movies: lookup, show page**
 
