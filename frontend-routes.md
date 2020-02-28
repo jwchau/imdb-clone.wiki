@@ -10,32 +10,36 @@ The following routes will render between `NavBar` and `Footer` components.
 * `/`
   * `Splash`
 * `/login`
-  * `SessionForm`
+  * `loginFormContainer`
+    * `SessionForm` -modal
 * `/signup`
-  * `New User Form`
+  * `loginFormContainer`
+    * `New User Form` -modal
 * `/movies`
-  * `moviesIndex`
-    *`movieIndexItem`
+  * `moviesIndexContainer`
+    * `moviesIndex`
+      * `movieIndexItem`
 * `/movies/:id`
   * `movieItemContainer`
     * `movieItem`
-      * `detailsItemContainer`
-        * `detailsItem`
-      * `castcrewItemContainer`
-        * `castcrewItems`
-      * `reviewsIndex`
-        * `reviewsIndexItem`
-      * `ratingsIndex`
-        * `ratingsIndexItem`
+      * `detailsItem`
+      * `castcrewItems`
+      * `reviewsIndexItem`
+      * `ratingsIndexItem`
 * `/reviews/:id`
   * `reviewItemContainer`
     * `reviewItem`
 * `/ratings/:id`
-  * `ratingItemContainer`
-    * `ratingItem`
+  * `ratingItem`
+* `/people`
+  * `peopleIndexContainer`
+    * `peopleIndex`
 * `/people/:id`
-  * `moviesIndex`
-    * `movieIndexItem`
-* `/tag/:id`
-  * `moviesIndex`
-    * `movieIndexItem`
+  * `personItemContainer`
+    * `personItem`
+* `/tags`
+  * `tagsIndexContainer`
+    * `tagsIndex`
+* `/tags/:id`
+  * `moviesIndexContainer`
+  * `peopleIndexContainer`
