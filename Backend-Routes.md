@@ -14,6 +14,7 @@
 
 ### **tags**
 * `GET /api/tags` - returns the relevant `movies`/`people` filtered by `data`/`params`
+* `GET /api/tags/:id` - return all `movies`/`people` associated with `tag` `id`
 
 ### **users**
 * `GET /api/users` - returns the relevant `users` filtered by `data`/`params`
