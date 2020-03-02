@@ -48,23 +48,25 @@
 | `score`       | integer  | not null                       |
 * index on `[:movie_id, :user_id]`, unique: true
 
-
-## **`taggers`**
+> _Using Gutentag library_
+## **`taggings`**
 | column name       | datatype | details                                |
 |-------------------|----------|----------------------------------------|
 | `id`              | integer  | not null, primary key                  |
-| `tag_id`          | integer  | not null, indexed, foreign key, unique |
-| `taggerable_id`   | integer  | not null, foreign key                  |
-| `taggerable_type` | string   | not null, foreign key                  |
-* index on `[:tag_id, :taggerable_id, :taggerable_type]` :polymorphic association 
+| `tag_id`          | integer  | not null, indexed, foreign key         |
+| `taggable_id`     | integer  | not null, foreign key                  |
+| `taggable_type`   | string   | not null, foreign key                  |
+* index on `[:tag_id, :taggable_id, :taggable_type]` :polymorphic association 
 * `tag_id` is a foreign key to tags table
 
 ## **`tags`**
-| column name   | data type | details                   |
-|---------------|-----------|---------------------------|
-| `id`          | integer   | not null, primary key     |
-| `name`        | string    | not null, indexed, unique |
+| column name      | data type | details                       |
+|------------------|-----------|-------------------------------|
+| `id`             | integer   | not null, primary key         |
+| `name`           | string    | not null, indexed, unique     |
+| `taggings_count` | string    | not null, indexed, default: 0 |
 * index on `name`
+* index on `taggings_count`
 
 ## **`people`**
 | column name   | datatype | details                   |
