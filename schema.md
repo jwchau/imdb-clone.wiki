@@ -20,7 +20,7 @@
 | `id`          | integer  | not null, primary key |
 | `title`       | string   | not null, indexed     |
 | `year`        | integer  | not null, indexed     |
-| `score`       | integer  | not null              |
+| `score`       | float    | not null              |
 | `created_at`  | datetime | not null              |
 | `updated_at`  | datetime | not null              |
 * index on `title`, unique: true
