@@ -20,7 +20,6 @@
 | `id`          | integer  | not null, primary key |
 | `title`       | string   | not null, indexed     |
 | `year`        | integer  | not null, indexed     |
-| `runtime`     | integer  | not null              |
 | `score`       | integer  | not null              |
 | `created_at`  | datetime | not null              |
 | `updated_at`  | datetime | not null              |
@@ -101,6 +100,7 @@
 |---------------|----------|---------------------------|
 | `id`          | integer  | not null, primary key     |
 | `movie_id`    | integer  | not null, indexed, unique |
+| `runtime`     | integer  |                           |
 | `summary`     | string   |                           |
 | `storyline`   | text     |                           |
 | `synopsis`    | text     |                           |
