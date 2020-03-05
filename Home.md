@@ -2,7 +2,7 @@
 
 # IMDB Design Documents
 
-[IMDB Live]()
+[IMDB Live](https://my-imdbclone.herokuapp.com/#/)
 
 * [MVP list](https://github.com/jwchau/fullstackproject/wiki/mvp-list)
 * [Schema](https://github.com/jwchau/fullstackproject/wiki/schema)
